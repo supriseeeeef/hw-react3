@@ -1,0 +1,27 @@
+import PropTypes from 'prop-types';
+import styles from './FriendList.module.css';
+
+
+export default function FriendList({ friends }) {
+    return (
+        <ul className={styles.list}>
+            {friends.map(friend => (
+                <li key={friend.id} className={styles.item}>
+                    <span className={friend.isOnline ? styles.online : styles.offline} />
+                    {friend.name}
+                </li>
+            ))}
+        </ul>
+    );
+}
+
+
+FriendList.propTypes = {
+    friends: PropTypes.arrayOf(
+        PropTypes.shape({
+            id: PropTypes.number.isRequired,
+            name: PropTypes.string.isRequired,
+            isOnline: PropTypes.bool.isRequired,
+        })
+    ).isRequired,
+};

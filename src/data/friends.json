@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Mango",
+        "isOnline": true
+    },
+    {
+        "id": 2,
+        "name": "Kiwi",
+        "isOnline": false
+    }
+]
